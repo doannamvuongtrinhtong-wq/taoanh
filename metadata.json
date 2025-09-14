@@ -1,0 +1,5 @@
+{
+  "name": "AI Character Image Generator",
+  "description": "An application to generate unique character images using AI, based on user-defined attributes.",
+  "requestFramePermissions": []
+}
